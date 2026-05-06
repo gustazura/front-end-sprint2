@@ -1,0 +1,32 @@
+:root{
+    --color-primary: blue;
+    --bg-dark: #141414;
+    --bg-card: #555;
+    --text-color: #fff;
+    --bd-rgba: rgba(0, 0, 0, 0.8);
+    --btn-color: #00ff88;
+    --font-family: 'Montserrat', sans-serif;
+}
+ 
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body{
+    background: var(--bg-dark);
+    color: var(--text-color);
+}
+ 
+header{
+    display: flex;
+    text-align: center;
+    padding: 20px 5%; /* 20 px: topo e baixo     5% - esquerda e direita */
+    background: var(--color-primary);
+    gap: 20px;
+}
+
+.titulo{
+    font-family: var(--font-family);
+}
